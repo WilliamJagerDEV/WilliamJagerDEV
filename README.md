@@ -4,9 +4,11 @@
 
 [**Ver portfólio de sistemas e jogos ↗**](https://williamjagerdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/william-jager-dev/) · [E-mail](mailto:williamjager.dev@gmail.com)
 
-Na **Miles Dreams**, desenvolvo e mantenho o ERP, o CRM, sites e plataformas de gestão. Integro sistemas externos por APIs e automatizo processos. Uso agentes de IA no desenvolvimento, com revisão de código e testes de regressão.
+Na **Miles Dreams**, desenvolvo e mantenho o ERP, o CRM, sites e plataformas de gestão. Integro sistemas externos por APIs e automatizo processos.
 
-Também desenvolvo **jogos 3D para Android**, da modelagem de personagens à programação de mecânicas e aos testes de jogabilidade.
+Atuo na análise e resolução de incidentes, identificando causas, validando regras de negócio e direcionando agentes de IA na implementação de correções. Realizo testes funcionais e de regressão para assegurar a estabilidade e a integridade dos sistemas antes da publicação em produção.
+
+Desenvolvo jogos independentes para Android, utilizando Java, JavaScript, Three.js, WebGL e OpenGL ES. Minha atuação abrange modelagem 3D, programação de mecânicas de jogo, renderização gráfica, integração com Firebase, persistência de dados e otimização de desempenho. Utilizo agentes de IA na prototipagem, implementação de funcionalidades, testes e refinamento da jogabilidade.
 
 ## Tecnologias e ferramentas
 
@@ -24,13 +26,13 @@ Também desenvolvo **jogos 3D para Android**, da modelagem de personagens à pro
 ## Jogos em desenvolvimento
 
 **Metal Rivals** · JavaScript, Three.js e Android WebView  
-Batalhe por novas peças e aprimore seu robô. O sistema modular permite combinar peças em 3D e salvar configurações para os duelos.
+Implementação de um sistema modular de componentes 3D com Three.js, persistência de configurações e integração com Android WebView.
 
 **Chicken Strike** · Java, Three.js, WebGL e Firebase  
-Lembra das galinhas que você atacou em outros jogos? Elas também lembram. Neste RPG de ação, uma WebView integrada ao Android renderiza o jogo em 3D e o Cloud Firestore guarda o progresso.
+Integração entre Java e WebView para renderização 3D com Three.js e WebGL. Autenticação com Google via Firebase Authentication e persistência de dados no Cloud Firestore.
 
 **Mobimon** · Java 17, Android SDK e OpenGL ES  
-A luz estimada pela câmera e o ruído captado pelo microfone influenciam o tipo de criatura que nasce para as batalhas PvP. A renderização 3D usa shaders em GLSL.
+Processamento de dados da câmera e do microfone para geração de personagens a partir da luminosidade e do ruído ambiente. Renderização 3D com shaders em GLSL.
 
 ## Experiência em sistemas
 
